@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="AgroCasanare Digital - Productos derivados de la ganadería y agricultura del Casanare. Carnes, lácteos, arroz, palma y plátano de la mejor calidad.">
+    <title>AgroCasanare Digital - Sabor del Llano</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    
+</head>
+<body>
+    <header>
+        <div class="header-contenedor">
+            <div class="logo">
+                <img src="img/logo.jpg" alt="Logo AgroCasanare Digital - Una hoja verde que representa el campo yopalense" width="60" height="60">
+                <h1>AgroCasanare Digital</h1>
+            </div>
+            <!-- Botón hamburguesa para los dispositivos moviles -->
+            <button class="menu-hamburguesa" id="menuHamburguesa" aria-label="Abrir menú de navegación">☰</button>
+        </div>
+        <p class="slogan">Sabor del Llano - Tradición y calidad desde Yopal</p>
+    </header>
+
+    <!-- Navegación -->
+    <nav id="navPrincipal">
+        <ul class="menu-navegacion">
+            <li><a href="#inicio" class="nav-link">Inicio</a></li>
+            <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+            <li><a href="#productos" class="nav-link">Productos</a></li>
+            <li><a href="#cotizador" class="nav-link">Cotizador</a></li>
+            <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+    </nav>
+
+    
+    <main>
+
+        <!-- Sección Inicio de bienvenida -->
+        <section id="inicio" class="seccion">
+            <div class="bienvenida">
+                <h2>Bienvenidos a AgroCasanare Digital</h2>
+                <p>Somos una empresa familiar comprometida con llevar lo mejor del campo yopalense a su mesa. Productos frescos, sostenibles y de la más alta calidad.</p>
+                <button class="btn-principal" id="btnCotizarAhora">Cotizar ahora</button>
+            </div>
+        </section>
+
+        <!-- Seccion Nosotros historia y mision -->
+        <section id="nosotros" class="seccion">
+            <h2>Nuestra historia</h2>
+            <article class="historia-articulo">
+                <p><strong>AgroCasanare Digital</strong> nació hace más de 20 años en la vereda El Chaparral, Yopal. Lo que comenzó como una pequeña vaquería de 15 cabezas de ganado, hoy es un referente regional en productos ganaderos y agrícolas.</p>
+                <p>La familia Rodríguez, fundadora de la empresa, ha mantenido vivo el legado de respeto por la tierra y compromiso con la calidad. Cada producto que ofrecemos refleja el esfuerzo y la tradición del llano casanareño.</p>
+                <p><strong>Misión:</strong> Ofrecer alimentos frescos y de calidad, derivados de la ganadería y agricultura regional, promoviendo prácticas sostenibles y el desarrollo de nuestra comunidad.</p>
+                <p><strong>Visión:</strong> Ser la empresa agropecuaria más confiable del departamento de Casanare, reconocida por su innovación y compromiso con el campo colombiano para el año 2030.</p>
+            </article>
+        </section>
+
+        <!-- Sección Productos -->
+        <section id="productos" class="seccion">
+            <h2>Nuestros productos</h2>
+            <div class="galeria-productos">
+                
+                <!-- Producto 1: Carne -->
+                <article class="producto-card">
+                    <img src="img/carnes_res.png" alt="Corte de carne de res premium de AgroCasanare" class="producto-imagen">
+                    <h3>Carne de res</h3>
+                    <p>Carne premium, maduración natural y ternera de pastoreo. Cortes jugosos y llenos de sabor.</p>
+                    <div class="precio">$18.500 / kg</div>
+                    <button class="btn-cotizar-producto" data-producto="Carne de res" data-precio="18500">Cotizar</button>
+                </article>
+
+                <!-- Producto 2: Arroz -->
+                <article class="producto-card">
+                    <img src="img/Arroz_de_secano.jpg" alt="Arroz de secano cultivado en Yopal - Casanare" class="producto-imagen">
+                    <h3>Arroz de secano</h3>
+                    <p>Arroz orgánico cultivado en nuestras tierras. Grano largo, suelto y con el auténtico sabor del llano.</p>
+                    <div class="precio">$4.200 / kg</div>
+                    <button class="btn-cotizar-producto" data-producto="Arroz de secano" data-precio="4200">Cotizar</button>
+                </article>
+
+                <!-- Producto 3: Lácteos -->
+                <article class="producto-card">
+                    <img src="img/lacteos.jpg" alt="Queso campesino y yogur natural de AgroCasanare" class="producto-imagen">
+                    <h3>Lácteos</h3>
+                    <p>Queso campesino artesanal, yogur natural probiótico y leche fresca pasteurizada del día.</p>
+                    <div class="precio">$15.400 / kg (queso) | $3.800 / litro (leche)</div>
+                    <button class="btn-cotizar-producto" data-producto="Lácteos variados" data-precio="15400">Cotizar</button>
+                </article>
+
+                <!-- Producto adicional 4: Palma -->
+                <article class="producto-card">
+                    <img src="img/Aceite_de_palma.jpg" alt="Aceite de palma extra virgen de Casanare" class="producto-imagen">
+                    <h3>Aceite de palma</h3>
+                    <p>Aceite de palma extra virgen, prensado en frío. Ideal para cocina saludable y gourmet.</p>
+                    <div class="precio">$12.700 / botella 900ml</div>
+                    <button class="btn-cotizar-producto" data-producto="Aceite de palma" data-precio="12700">Cotizar</button>
+                </article>
+
+                <!-- Producto adicional 5: Plátano -->
+                <article class="producto-card">
+                    <img src="img/Plátano_hartón.jpg" alt="Plátano hartón maduro de Yopal" class="producto-imagen">
+                    <h3>Plátano hartón</h3>
+                    <p>Plátano maduro para cocinar, cultivado sin químicos. Perfecto para patacones y dulces.</p>
+                    <div class="precio">$2.800 / unidad</div>
+                    <button class="btn-cotizar-producto" data-producto="Plátano hartón" data-precio="2800">Cotizar</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- Aside con datos curiosos del sector agropecuario -->
+        <aside class="aside-curiosidades">
+            <h3>🌾 Datos curiosos de Casanare</h3>
+            <ul>
+                <li>📊 Casanare es el segundo mayor productor de arroz de Colombia.</li>
+                <li>🐄 La ganadería en Casanare representa el 15% de la producción nacional de carne.</li>
+                <li>🌴 La palma de aceite genera más de 10,000 empleos directos en la región.</li>
+                <li>🥛 Yopal es reconocido por sus quesos artesanales de alta calidad.</li>
+                <li>🌍 El departamento tiene más de 500,000 hectáreas dedicadas a cultivos y pastos.</li>
+            </ul>
+        </aside>
+
+        <!-- Sección Cotizador -->
+        <section id="cotizador" class="seccion">
+            <h2>Cotizador de pedido</h2>
+            <p>Complete el formulario para obtener un valor aproximado de su pedido.</p>
+            
+            <form id="formCotizador" class="formulario-cotizador">
+                <div class="campo-formulario">
+                    <label for="nombreCliente">Nombre completo *</label>
+                    <input type="text" id="nombreCliente" name="nombreCliente" required aria-required="true">
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="productoCotizar">Producto *</label>
+                    <select id="productoCotizar" name="productoCotizar" required>
+                        <option value="">Seleccione un producto...</option>
+                        <option value="18500|Carne de res">Carne de res - $18,500/kg</option>
+                        <option value="4200|Arroz de secano">Arroz de secano - $4,200/kg</option>
+                        <option value="15400|Queso campesino">Queso campesino - $15,400/kg</option>
+                        <option value="3800|Leche fresca">Leche fresca - $3,800/litro</option>
+                        <option value="12700|Aceite de palma">Aceite de palma - $12,700/botella</option>
+                        <option value="2800|Plátano hartón">Plátano hartón - $2,800/unidad</option>
+                    </select>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="cantidadProducto">Cantidad * (mínimo 1)</label>
+                    <input type="number" id="cantidadProducto" name="cantidadProducto" min="1" value="1" required>
+                </div>
+
+                <button type="submit" class="btn-principal btn-calcular">Calcular pedido</button>
+            </form>
+
+            <div id="resultado" class="resultado-cotizador" style="display: none;">
+                <!-- El resultado se mostrará aquí dinámicamente -->
+            </div>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section id="contacto" class="seccion">
+            <h2>Contáctenos</h2>
+            <div class="contacto-contenido">
+                <div class="info-contacto">
+                    <h3>Información de contacto</h3>
+                    <p><strong>📍 Dirección:</strong> Carrera 18 No. 9A - 10, Barrio Bello Horizonte, Yopal - Casanare</p>
+                    <p><strong>📞 Teléfono:</strong> +57 (321) 499 9245</p>
+                    <p><strong>🕒 Horario:</strong> Lunes a sábado: 7:00 AM - 6:00 PM</p>
+                </div>
+               <div class="redes-sociales">
+    <h3>Síganos en redes</h3>
+    
+    <!-- Iconos circulares uniformes -->
+    <div class="redes-iconos">
+        <a href="https://www.facebook.com/Agrocasanareoficial" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <img src="img/icono_face.png" alt="Facebook" width="24" height="24">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/agrocasanareoficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <img src="img/ico_insta.png" alt="Instagram" width="24" height="24">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://api.whatsapp.com/send?phone=573214999245&text=Hola,%20vengo%20de%20la%20pagina%20web%20y%20estoy%20interesado%20en" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <img src="img/ico_whats.png" alt="WhatsApp" width="24" height="24">
+        </a>
+    </div>
+    
+    <!-- Texto de las redes  -->
+    <p class="redes-texto">
+        <i class="fab fa-facebook-f"></i> Facebook: <a href="https://www.facebook.com/Agrocasanareoficial" target="_blank">AgroCasanare</a>
+        
+    </p>
+    <p class="redes-texto">
+        <i class="fab fa-instagram"></i> Instagram: <a href="https://www.instagram.com/agrocasanareoficial/" target="_blank">agrocasanareoficial</a>
+    </p>
+    <p class="redes-texto">
+        <i class="fab fa-whatsapp"></i> WhatsApp: <a href="https://api.whatsapp.com/send?phone=573214999245&text=Hola,%20vengo%20de%20la%20pagina%20web%20y%20estoy%20interesado%20en" target="_blank">+57 (321) 499 9245</a>
+    </p>
+</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+ <div class="footer-contenido">
+        <p>AgroCasanare Digital - Comprometidos con el campo yopalense</p>
+        <p>Dirección: Carrera 19 # 8-32, Yopal, Casanare</p>
+        <div class="footer-redes">
+            <a href="https://www.facebook.com/Agrocasanareoficial" target="_blank" rel="noopener noreferrer">
+                <img src="img/icono_face.png" alt="Facebook" width="24" height="24">
+            </a>
+            <a href="https://www.instagram.com/agrocasanareoficial/" target="_blank" rel="noopener noreferrer">
+                <img src="img/ico_insta.png" alt="Instagram" width="24" height="24">
+            </a>
+            <a href="https://api.whatsapp.com/send?phone=573214999245&text=Hola,%20vengo%20de%20la%20pagina%20web%20y%20estoy%20interesado%20en" target="_blank" rel="noopener noreferrer">
+                <img src="img/ico_whats.png" alt="WhatsApp" width="24" height="24">
+            </a>
+        </div>
+        <p id="copyright"></p>
+    </div>
+    </footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>
